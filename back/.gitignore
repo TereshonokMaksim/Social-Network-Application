@@ -1,0 +1,17 @@
+node_modules
+# Keep environment variables out of control
+.env
+
+/src/generated/prisma
+/db
+/src/generated
+
+package-lock.json
+
+media/original/*.*
+media/thumbnail/*.*
+media/original/post/*.*
+media/thumbnail/messages/*.*
+media/original/post/*.*
+media/thumbnail/messages/*.*
+src_save
